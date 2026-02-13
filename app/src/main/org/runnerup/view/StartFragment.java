@@ -1295,6 +1295,13 @@ public class StartFragment extends Fragment implements TickListener, GpsInformat
       } else {
         onGpsTrackerBound();
       }
+
+      SharedPreferences prefs = PreferenceManager.getDefaultSharedPreferences(requireContext());
+      if (prefs.getBoolean("pref_post_workout_history", false)) {
+        if (requireActivity() instanceof MainLayout mainLayout) {
+          mainLayout.showPage(1); // 1 is History tab
+        }
+      }
     } else {
       advancedWorkoutListAdapter.reload();
     }

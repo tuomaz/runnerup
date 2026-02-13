@@ -206,6 +206,17 @@ public class MainLayout extends AppCompatActivity {
   }
 
   /**
+   * Switches the ViewPager to the specified page index.
+   *
+   * @param index The index of the page to show (e.g., 0 for Start, 1 for History).
+   */
+  public void showPage(int index) {
+    if (pager != null && index >= 0 && index < pager.getAdapter().getItemCount()) {
+      pager.setCurrentItem(index);
+    }
+  }
+
+  /**
    * An {@link OnBackPressedCallback} instance that provides custom handling for back navigation
    * within the activity.
    *
