@@ -373,4 +373,7 @@
   <string name="SPORT_TREADMILL">Treadmill</string>
   <string name="SPORT_GYM">Gym</string>
   <string name="SPORT_STATIONARY_BIKE">Stationary bike</string>
+    <string name="Post_workout_category">Post-workout</string>
+    <string name="pref_post_workout_history_title">Go to History after workout</string>
+    <string name="pref_post_workout_history_summary">Automatically switch to History tab after saving or discarding an activity</string>
 </resources>

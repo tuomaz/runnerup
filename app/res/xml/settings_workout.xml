@@ -175,4 +175,17 @@
             app:iconSpaceReserved="false" />
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="@string/Post_workout_category"
+        android:title="@string/Post_workout_category"
+        app:iconSpaceReserved="false">
+        <CheckBoxPreference
+            android:defaultValue="false"
+            android:key="pref_post_workout_history"
+            android:persistent="true"
+            android:summary="@string/pref_post_workout_history_summary"
+            android:title="@string/pref_post_workout_history_title"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
 </PreferenceScreen>
